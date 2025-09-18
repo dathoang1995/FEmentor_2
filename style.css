@@ -1,0 +1,143 @@
+@font-face {
+        font-family: "HankenGrotesk";
+        src: local("HankenGrotesk"), url("./assets/fonts/HankenGrotesk-VariableFont_wght.ttf");
+}
+
+:root {
+        --light-red: hsl(0, 100%, 67%);
+        --orangey-yellow: hsl(39, 100%, 56%);
+        --green-teal: hsl(166, 100%, 37%);
+        --cobalt-blue: hsl(234, 85%, 45%);
+
+        /* gradient color */
+
+        --slate-blue: hsl(252, 100%, 67%);
+        --royal-blue: hsl(241, 81%, 54%);
+        --circle-violet: hsla(256, 72%, 46%, 1);
+        --circle-persian: hsla(241, 72%, 46%, 0);
+        --white: hsl(0, 0%, 100%);
+        --pale-blue: hsl(221, 100%, 96%);
+        --light-lavender: hsl(241, 100%, 89%);
+        --dark-gray-blue: hsl(224, 30%, 27%);
+}
+
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
+
+html {
+        font-size: 62.5%;
+        font-family: "HankenGrotesk";
+}
+
+.container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+}
+
+.content {
+        background-color: var(--white);
+        display: flex;
+        height: 40rem;
+        width: 54rem;
+        border-radius: 2rem;
+        box-shadow: 1px 10px 25px hsl(222, 100%, 89%);
+}
+
+.result {
+        background: linear-gradient(to bottom, var(--slate-blue), var(--royal-blue));
+        width: 50%;
+        border-radius: 2rem;
+        font-size: 1.8rem;
+        text-align: center;
+}
+
+.title {
+        font-weight: 500;
+        color: var(--pale-blue);
+        opacity: 0.7;
+        margin: 2.5rem;
+}
+.num {
+        background: linear-gradient(to bottom, var(--circle-violet), var(--circle-persian));
+        width: 14rem;
+        height: 14rem;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin: 0 auto;
+}
+
+.num-one {
+        color: var(--white);
+        font-size: 5rem;
+        font-weight: 800;
+}
+
+.num-two {
+        color: var(--white);
+        opacity: 0.5;
+        font-size: 1.4rem;
+}
+
+.great {
+        color: var(--white);
+        margin: 1.8rem 0;
+        font-size: 2.5rem;
+        font-weight: 700;
+}
+
+.des {
+        color: var(--white);
+        opacity: 0.5;
+        font-size: 1.4rem;
+        padding: 0px 3rem;
+}
+
+.summary {
+        width: 50%;
+        padding: 0 3rem;
+}
+
+.summary-title {
+        font-weight: 700;
+        font-size: 1.8rem;
+        margin: 2.5rem 0;
+}
+
+.btn {
+        width: 100%;
+        height: 4rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0.5rem 0;
+        font-size: 1.6rem;
+        font-weight: 500;
+        border-radius: 1rem;
+}
+
+.reaction {
+        background-color: hsla(0, 100%, 67%, 0.1);
+}
+
+img {
+        margin: 0 1rem;
+}
+
+.des-reaction {
+        color: var(--light-red);
+}
+
+.btn-left {
+        display: flex;
+}
+
+@media (max-width<= 375px) {
+}
